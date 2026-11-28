@@ -1,5 +1,5 @@
 {
-  "wiki_count": 15,
+  "wiki_count": 16,
   "used_sources": [
     "https://m.puercp.com/gongxiao/tea_944.html",
     "https://m.puercp.com/wenhua/tea_903.html",
@@ -7,14 +7,12 @@
     "https://m.puercp.com/wenhua/tea_955.html",
     "https://m.puercp.com/gushu/tea_431.html"
   ],
-  "last_run": "2026-11-27",
+  "last_run": "2026-11-28",
   "last_jobs": [
-    "wiki",
-    "knowledge"
+    "wiki"
   ],
   "last_notes": [
-    "wiki/jinqiao-tea (varieties) ← wiki.dazi.uk/jin-qiao-cha",
-    "knowledge/ancient-tea-tree-single-plant-confusion-20261127 ← new.dazi.uk"
+    "wiki/pingyang-chaoyang-tea-region (brewing) ← wiki.dazi.uk/ping-yang-chao-yang"
   ],
   "seo_count": 5,
   "used_wiki_sources": [
@@ -30,7 +28,8 @@
     "hong-long",
     "xi-lin-na-zuo",
     "std-gbz265762011",
-    "jin-qiao-cha"
+    "jin-qiao-cha",
+    "ping-yang-chao-yang"
   ],
   "used_knowledge_sources": [
     "https://m.puercp.com/baocun/tea_267.html",
