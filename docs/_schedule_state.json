@@ -1,5 +1,5 @@
 {
-  "wiki_count": 16,
+  "wiki_count": 17,
   "used_sources": [
     "https://m.puercp.com/gongxiao/tea_944.html",
     "https://m.puercp.com/wenhua/tea_903.html",
@@ -7,12 +7,14 @@
     "https://m.puercp.com/wenhua/tea_955.html",
     "https://m.puercp.com/gushu/tea_431.html"
   ],
-  "last_run": "2026-11-28",
+  "last_run": "2026-11-30",
   "last_jobs": [
-    "wiki"
+    "wiki",
+    "knowledge"
   ],
   "last_notes": [
-    "wiki/pingyang-chaoyang-tea-region (brewing) ← wiki.dazi.uk/ping-yang-chao-yang"
+    "wiki/huangyan-tea (wellness) ← wiki.dazi.uk/huang-yan-cha",
+    "knowledge/puer-foam-method-20261130 ← new.dazi.uk"
   ],
   "seo_count": 5,
   "used_wiki_sources": [
@@ -29,7 +31,8 @@
     "xi-lin-na-zuo",
     "std-gbz265762011",
     "jin-qiao-cha",
-    "ping-yang-chao-yang"
+    "ping-yang-chao-yang",
+    "huang-yan-cha"
   ],
   "used_knowledge_sources": [
     "https://m.puercp.com/baocun/tea_267.html",
@@ -38,6 +41,7 @@
     "https://m.puercp.com/paofa/tea_936.html",
     "https://m.puercp.com/gongyi/tea_248.html",
     "https://m.puercp.com/gongyi/tea_414.html",
-    "https://m.puercp.com/gushu/tea_1050.html"
+    "https://m.puercp.com/gushu/tea_1050.html",
+    "https://m.puercp.com/paofa/tea_785.html"
   ]
 }

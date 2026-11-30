@@ -133,3 +133,14 @@
 [2026-11-28 22:31:56] INFO 写入 content/wiki/en/pingyang-chaoyang-tea-region.md
 [2026-11-28 22:31:56] INFO 写入 content/wiki/zh/pingyang-chaoyang-tea-region.md
 [2026-11-28 22:31:56] INFO 完成 2 个文件: wiki/pingyang-chaoyang-tea-region (brewing) ← wiki.dazi.uk/ping-yang-chao-yang
+[2026-11-30 22:57:22] INFO ===== dazi.uk 全站调度开始（仅智谱） =====
+[2026-11-30 22:57:23] INFO 科普源已刷新：new.dazi.uk/knowledge.html → 474 条
+[2026-11-30 22:57:23] WARN wiki 素材源刷新失败（沿用本地索引）: HTTPError HTTP Error 404: Not Found
+[2026-11-30 22:57:23] INFO 今日任务: wiki, knowledge
+[2026-11-30 22:57:35] INFO 智谱生成成功 model=glm-4-plus
+[2026-11-30 22:57:50] INFO 智谱生成成功 model=glm-4-plus
+[2026-11-30 22:57:55] INFO 智谱生成成功 model=glm-4-plus
+[2026-11-30 22:57:55] INFO 写入 content/wiki/en/huangyan-tea.md
+[2026-11-30 22:57:55] INFO 写入 content/wiki/zh/huangyan-tea.md
+[2026-11-30 22:57:55] INFO 写入 content/knowledge/puer-foam-method-20261130.json
+[2026-11-30 22:57:55] INFO 完成 3 个文件: wiki/huangyan-tea (wellness) ← wiki.dazi.uk/huang-yan-cha | knowledge/puer-foam-method-20261130 ← new.dazi.uk
