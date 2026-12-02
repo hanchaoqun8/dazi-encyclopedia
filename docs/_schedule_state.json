@@ -1,5 +1,5 @@
 {
-  "wiki_count": 18,
+  "wiki_count": 19,
   "used_sources": [
     "https://m.puercp.com/gongxiao/tea_944.html",
     "https://m.puercp.com/wenhua/tea_903.html",
@@ -7,14 +7,14 @@
     "https://m.puercp.com/wenhua/tea_955.html",
     "https://m.puercp.com/gushu/tea_431.html"
   ],
-  "last_run": "2026-12-01",
+  "last_run": "2026-12-02",
   "last_jobs": [
     "wiki",
-    "seo"
+    "knowledge"
   ],
   "last_notes": [
-    "wiki/tea-housewarming-customs (buying) ← wiki.dazi.uk/cha-yu-qiao-qian",
-    "seo/nahang-jingdong-dajie-weather-batch-data"
+    "wiki/antimicrobial-properties-of-tea (culture) ← wiki.dazi.uk/kang-jun",
+    "knowledge/dragon-boat-festival-puer-tea-20261202 ← new.dazi.uk"
   ],
   "seo_count": 6,
   "used_wiki_sources": [
@@ -33,7 +33,8 @@
     "jin-qiao-cha",
     "ping-yang-chao-yang",
     "huang-yan-cha",
-    "cha-yu-qiao-qian"
+    "cha-yu-qiao-qian",
+    "kang-jun"
   ],
   "used_knowledge_sources": [
     "https://m.puercp.com/baocun/tea_267.html",
@@ -43,6 +44,7 @@
     "https://m.puercp.com/gongyi/tea_248.html",
     "https://m.puercp.com/gongyi/tea_414.html",
     "https://m.puercp.com/gushu/tea_1050.html",
-    "https://m.puercp.com/paofa/tea_785.html"
+    "https://m.puercp.com/paofa/tea_785.html",
+    "https://m.puercp.com/gongyi/tea_333.html"
   ]
 }
